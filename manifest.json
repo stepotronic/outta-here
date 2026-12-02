@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "outta-here",
+  "version": "1.0",
+  "description": "Clears cookies, IndexedDB, local storage, and session storage for the current domain and reloads the page.",
+  "permissions": [
+    "cookies",
+    "tabs",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "outta-here",
+    "default_icon": {
+      "16": "m-outta-here.png",
+      "48": "m-outta-here.png",
+      "128": "m-outta-here.png"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "outta-here@stepotronic.de",
+      "strict_min_version": "109.0"
+    }
+  }
+}

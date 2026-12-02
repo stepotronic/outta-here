@@ -1,0 +1,48 @@
+<!--
+  outta-here – Firefox Extension
+  Popup UI
+  
+  ⚠️ AI DISCLOSURE
+  This file was generated with assistance from Cline, an AI coding agent for
+  Visual Studio Code. The code should be reviewed and tested before production use.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>outta-here</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>outta-here</h1>
+    <p id="currentDomain">Loading current domain…</p>
+
+    <div id="domainList" class="domain-list">
+      <!-- Domains are inserted here by JavaScript -->
+    </div>
+
+    <div id="storageTypes" class="storage-types">
+      <strong>Clear data types:</strong>
+      <label><input type="checkbox" id="typeCookies" checked /> Cookies</label>
+      <label><input type="checkbox" id="typeLocalStorage" checked /> Local Storage</label>
+      <label><input type="checkbox" id="typeSessionStorage" checked /> Session Storage</label>
+      <label><input type="checkbox" id="typeIndexedDB" checked /> IndexedDB</label>
+    </div>
+
+    <div id="reloadOption" class="reload-option">
+      <label><input type="checkbox" id="typeReload" checked /> Reload page after clearing</label>
+    </div>
+
+    <div id="confirmGroup" class="confirm-group">
+      <input type="checkbox" id="confirmLogout" />
+      <label for="confirmLogout">I confirm that I want to clear the selected data.</label>
+    </div>
+
+    <button id="logoutBtn" type="button" disabled>Log Out Now</button>
+    <div id="status" class="status hidden"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
