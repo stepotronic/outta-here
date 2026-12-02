@@ -5,7 +5,7 @@
 #   make clean  - Remove generated artifacts
 #   make validate - Validate manifest.json syntax
 
-VERSION := 1.0
+VERSION := 1.0.1
 EXTENSION_NAME := outta-here
 ZIP_NAME := $(EXTENSION_NAME)-v$(VERSION).zip
 
