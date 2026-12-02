@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "outta-here",
   "version": "1.0",
-  "description": "Clears cookies, IndexedDB, local storage, and session storage for the current domain and reloads the page.",
+  "description": "This browser extension clears all stored data for the **current domain** and optionally reloads the page to force a fresh login (e.g. via SSO).",
   "permissions": [
     "cookies",
     "tabs",
@@ -38,7 +38,20 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "outta-here@stepotronic.de",
-      "strict_min_version": "109.0"
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "description": "This extension does not collect or transmit any personal data. All data processing happens locally in the browser.",
+        "purpose": "No data collection.",
+        "data_types": [],
+        "third_parties": [],
+        "required": ["none"]
+      }
     }
-  }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["m-outta-here.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
 }
